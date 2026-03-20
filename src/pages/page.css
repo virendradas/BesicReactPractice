@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    /* border: 1px solid red; */
+    height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.HomePageCon{
+    /* border: 1px solid red; */
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    border-radius: 10px;
+
+    background-color: #333;
+}
+.game{
+    /* border: 1px solid red; */
+    
+}
+
+.AboutPageCon{
+    background-color: #333;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.ContactPageCon{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+
+    background-color: #333;
+    padding: 2rem;
+    border-radius: 10px;
+}
